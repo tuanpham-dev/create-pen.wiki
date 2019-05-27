@@ -5,6 +5,7 @@
 ### NodeJS CLI application:
 * https://medium.com/@pongsatt/how-to-build-your-own-project-templates-using-node-cli-c976d3109129
 * https://github.com/pongsatt/mycli
+* https://github.com/yargs/yargs/blob/master/docs/examples.md
 ### Liquid Template
 * https://github.com/harttle/liquidjs
 * https://github.com/harttle/liquidjs#layout-templates-extends
