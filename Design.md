@@ -1,5 +1,5 @@
 ## Syntax:
-`create-pen <project_name> (-html|-liquid|-pug|-haml|-slim) (-scss|-sass|-sassc|-postcss) (-coffee|-type) (-tab|-space) (-size2|-size4)`
+`create-pen <project_name> --html (none|liquid|put|haml|slim) --css (none|scss|sass|sassc|postcss) --js (none|coffee|type) --indent (tab|space) --indent-size: (2|4)`
 
 ## Reference
 ### NodeJS CLI application:
