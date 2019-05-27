@@ -13,3 +13,4 @@
     * External css link.
     * External js link.
     * CSS Base: `None`, `Normalize`, `Reset`.
+* User need to be edit content section only so HTML template language has feature to extending a layout.
