@@ -1,0 +1,27 @@
+## Syntax:
+`create-pen <project_name> (-html|-liquid|-pug|-haml|-slim) (-scss|-sass|-sassc|-postcss) (-coffee|-type) (-tab|-space) (-size2|-size4)`
+
+## Reference
+### NodeJS CLI application:
+* https://medium.com/@pongsatt/how-to-build-your-own-project-templates-using-node-cli-c976d3109129
+* https://github.com/pongsatt/mycli
+### Liquid Template
+* https://github.com/harttle/liquidjs
+* https://github.com/harttle/liquidjs#layout-templates-extends
+* https://github.com/zzzoryn/gulp-liquidjs/blob/master/index.js
+### Pug Template
+* https://www.npmjs.com/package/gulp-pug
+* https://pugjs.org/language/inheritance.html
+### Haml (Coming soon)
+### Slim (Coming soon)
+### Sass, SCSS
+* https://www.npmjs.com/package/gulp-sass
+* https://www.npmjs.com/package/sass-convert
+### PostCSS
+* https://www.npmjs.com/package/gulp-postcss
+### CoffeeScript
+* https://www.npmjs.com/package/gulp-coffee
+### TypeScript
+* https://www.npmjs.com/package/gulp-typescript
+### Editor Config
+* https://editorconfig.org/
